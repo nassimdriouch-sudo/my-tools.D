@@ -34,10 +34,10 @@ p{margin:0;color:#c9c9c9}
 .wa svg{width:28px;height:28px}
 .bar{position:fixed;z-index:2;inset:auto 0 0;padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));background:#0a0a0a}
 .bar .wa{max-width:528px;margin:auto}
-.acts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.acts li:first-child{grid-column:1/-1}
-.acts a{display:grid;place-items:center;height:100%;min-height:60px;padding:10px;background:#262626;border-radius:14px;font-size:17px;font-weight:700;line-height:1.2;text-align:center}
+.map{display:block;width:100%;height:320px;border:0;border-radius:14px;background:#262626}
+.addr{margin:12px 0}
 .links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.links li:last-child{grid-column:1/-1}
 .links a{display:grid;place-items:center;min-height:52px;padding:6px;border-radius:14px;background:#fff;color:#0a0a0a;font-weight:700;text-align:center}
 </style>
 </head>
@@ -57,23 +57,16 @@ p{margin:0;color:#c9c9c9}
     </div>
   </header>
   <h1>Réservez en un message</h1>
-  <p>Touchez une activité : votre message WhatsApp est déjà prêt. Ouvert 7j/7, de 9h à 22h.</p>
-  <h2>Activités</h2>
-  <ul class="acts">
-    <li><a href="https://wa.me/212602587922?text=Bonjour%20N.A.R.%20%21%20Je%20viens%20de%20Snapchat.%20Je%20souhaite%20r%C3%A9server%20%3A%20Supercars.%0ADate%20%3A%20%0ANombre%20de%20personnes%20%3A%20">Supercars</a></li>
-    <li><a href="https://wa.me/212602587922?text=Bonjour%20N.A.R.%20%21%20Je%20viens%20de%20Snapchat.%20Je%20souhaite%20r%C3%A9server%20%3A%20Quad%20%26%20Raptor.%0ADate%20%3A%20%0ANombre%20de%20personnes%20%3A%20">Quad &amp; Raptor</a></li>
-    <li><a href="https://wa.me/212602587922?text=Bonjour%20N.A.R.%20%21%20Je%20viens%20de%20Snapchat.%20Je%20souhaite%20r%C3%A9server%20%3A%20Can-Am%20%26%20buggy.%0ADate%20%3A%20%0ANombre%20de%20personnes%20%3A%20">Can-Am &amp; buggy</a></li>
-    <li><a href="https://wa.me/212602587922?text=Bonjour%20N.A.R.%20%21%20Je%20viens%20de%20Snapchat.%20Je%20souhaite%20r%C3%A9server%20%3A%20Karting.%0ADate%20%3A%20%0ANombre%20de%20personnes%20%3A%20">Karting</a></li>
-    <li><a href="https://wa.me/212602587922?text=Bonjour%20N.A.R.%20%21%20Je%20viens%20de%20Snapchat.%20Je%20souhaite%20r%C3%A9server%20%3A%20Water%20karting.%0ADate%20%3A%20%0ANombre%20de%20personnes%20%3A%20">Water karting</a></li>
-    <li><a href="https://wa.me/212602587922?text=Bonjour%20N.A.R.%20%21%20Je%20viens%20de%20Snapchat.%20Je%20souhaite%20r%C3%A9server%20%3A%20Moto-cross.%0ADate%20%3A%20%0ANombre%20de%20personnes%20%3A%20">Moto-cross</a></li>
-    <li><a href="https://wa.me/212602587922?text=Bonjour%20N.A.R.%20%21%20Je%20viens%20de%20Snapchat.%20Je%20souhaite%20r%C3%A9server%20%3A%20Paintball%20%26%20tir.%0ADate%20%3A%20%0ANombre%20de%20personnes%20%3A%20">Paintball &amp; tir</a></li>
-  </ul>
+  <p>Dites-nous l’activité, la date et le nombre de personnes sur WhatsApp. Ouvert 7j/7, de 9h à 22h.</p>
   <h2>Nous trouver</h2>
+  <iframe class="map" title="Carte : N.A.R. Complexe Sportif, Marrakech" src="https://maps.google.com/maps?q=31.7679662,-7.8394094&amp;z=13&amp;hl=fr&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  <p class="addr">Centre Commune Bourrous, 40000 Marrakech. À 27 km de Jemaa el-Fna.</p>
   <ul class="links">
     <li><a href="https://maps.google.com/?cid=8738722265252502275">Google Maps</a></li>
-    <li><a href="tel:+212602587922">06 02 58 79 22</a></li>
+    <li><a href="https://waze.com/ul?ll=31.7679662%2C-7.8394094&amp;navigate=yes">Waze</a></li>
     <li><a href="https://www.instagram.com/n.a.r_complexe/">Instagram</a></li>
     <li><a href="https://www.tiktok.com/@n.a.r_complexe">TikTok</a></li>
+    <li><a href="tel:+212602587922">Appeler le 06 02 58 79 22</a></li>
   </ul>
 </main>
 <div class="bar"><a class="wa" href="https://wa.me/212602587922?text=Bonjour%20N.A.R.%20%21%20Je%20viens%20de%20Snapchat.%20Je%20souhaite%20r%C3%A9server.%0AActivit%C3%A9%20%3A%20%0ADate%20%3A%20%0ANombre%20de%20personnes%20%3A%20"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15L2 22l5.200-1.400A10 10 0 1 0 12 2Zm0 18.200a8.200 8.200 0 0 1-4.200-1.150l-.3-.18-3.080.81.820-3-.2-.31A8.200 8.200 0 1 1 12 20.200Zm4.500-6.140c-.25-.12-1.460-.72-1.690-.8-.23-.08-.39-.12-.56.13-.16.25-.64.8-.78.96-.14.17-.29.19-.54.06a6.700 6.700 0 0 1-3.350-2.930c-.25-.43.25-.4.720-1.340.08-.17.040-.31-.02-.43-.06-.13-.56-1.350-.77-1.840-.2-.49-.41-.42-.56-.43h-.48c-.17 0-.43.060-.66.310-.23.250-.87.850-.87 2.070s.89 2.400 1.010 2.570c.13.160 1.750 2.670 4.240 3.750 1.580.68 2.190.74 2.980.62.480-.07 1.460-.6 1.670-1.180.2-.58.2-1.070.14-1.180-.06-.1-.22-.16-.48-.29Z"/></svg>Réserver sur WhatsApp</a></div>
