@@ -37,6 +37,12 @@ p{margin:0;color:#c9c9c9}
 .acts img{width:100%;aspect-ratio:4/3;height:auto;object-fit:cover}
 .acts span{display:block;padding:10px 12px 13px;color:#d6d6d6}
 .acts b{display:block;color:#fff;font-size:17px;line-height:1.2}
+.car::after{content:"";position:absolute;inset:60% 0 0;background:linear-gradient(transparent,#0a0a0a)}
+.car span{z-index:1}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.gal li:first-child{grid-column:1/-1}
+.gal img{width:100%;height:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px}
+.gal li:first-child img{aspect-ratio:16/10}
 .packs{display:grid;gap:10px}
 .packs a{display:grid;grid-template-columns:1fr auto;gap:4px 12px;background:#b81414;border-radius:14px;padding:15px 16px}
 .packs b,.packs strong{font-size:20px;line-height:1.2}
@@ -50,7 +56,7 @@ p{margin:0;color:#c9c9c9}
 <main>
   <header>
     <img class="logo" src="img/logo-nar.webp" alt="N.A.R. Complexe Sportif Marrakech">
-    <a class="car" href="https://wa.me/212602587922?text=Bonjour%20N.A.R.%20%21%20Je%20viens%20de%20Snapchat.%20Je%20souhaite%20r%C3%A9server%20%3A%20Supercar.%0ADate%20%3A%20%0ANombre%20de%20personnes%20%3A%20"><img src="img/supercars-studio-m.webp" alt="Trois supercars" width="720" height="450"><span><b>Supercars</b>dès 2 000 DH</span></a>
+    <a class="car" href="https://wa.me/212602587922?text=Bonjour%20N.A.R.%20%21%20Je%20viens%20de%20Snapchat.%20Je%20souhaite%20r%C3%A9server%20%3A%20Supercar.%0ADate%20%3A%20%0ANombre%20de%20personnes%20%3A%20"><img src="img/lambo-saut.webp" alt="Deux clients sautent devant une Lamborghini bleue" width="960" height="1024"><span><b>Supercars</b>dès 2 000 DH</span></a>
   </header>
   <h1>Réservez en un message</h1>
   <p>Touchez une activité : votre message WhatsApp est déjà prêt. Ouvert 7j/7, de 9h à 22h.</p>
@@ -59,9 +65,17 @@ p{margin:0;color:#c9c9c9}
     <li><a href="https://wa.me/212602587922?text=Bonjour%20N.A.R.%20%21%20Je%20viens%20de%20Snapchat.%20Je%20souhaite%20r%C3%A9server%20%3A%20Quad%20%26%20Raptor.%0ADate%20%3A%20%0ANombre%20de%20personnes%20%3A%20"><img src="img/groupe-quad-m.webp" alt="" width="720" height="768" loading="lazy"><span><b>Quad &amp; Raptor</b>dès 100 DH</span></a></li>
     <li><a href="https://wa.me/212602587922?text=Bonjour%20N.A.R.%20%21%20Je%20viens%20de%20Snapchat.%20Je%20souhaite%20r%C3%A9server%20%3A%20Can-Am%20%26%20buggy.%0ADate%20%3A%20%0ANombre%20de%20personnes%20%3A%20"><img src="img/canam-jaune-m.webp" alt="" width="720" height="768" loading="lazy"><span><b>Can-Am &amp; buggy</b>dès 300 DH</span></a></li>
     <li><a href="https://wa.me/212602587922?text=Bonjour%20N.A.R.%20%21%20Je%20viens%20de%20Snapchat.%20Je%20souhaite%20r%C3%A9server%20%3A%20Karting.%0ADate%20%3A%20%0ANombre%20de%20personnes%20%3A%20"><img src="img/kart-depart-m.webp" alt="" width="720" height="768" loading="lazy"><span><b>Karting</b>dès 200 DH</span></a></li>
-    <li><a href="https://wa.me/212602587922?text=Bonjour%20N.A.R.%20%21%20Je%20viens%20de%20Snapchat.%20Je%20souhaite%20r%C3%A9server%20%3A%20Water%20karting.%0ADate%20%3A%20%0ANombre%20de%20personnes%20%3A%20"><img src="img/waterkart-action-m.webp" alt="" width="720" height="768" loading="lazy"><span><b>Water karting</b>dès 800 DH</span></a></li>
+    <li><a href="https://wa.me/212602587922?text=Bonjour%20N.A.R.%20%21%20Je%20viens%20de%20Snapchat.%20Je%20souhaite%20r%C3%A9server%20%3A%20Water%20karting.%0ADate%20%3A%20%0ANombre%20de%20personnes%20%3A%20"><img src="img/waterkart-equipe.webp" alt="" width="720" height="768" loading="lazy"><span><b>Water karting</b>dès 800 DH</span></a></li>
     <li><a href="https://wa.me/212602587922?text=Bonjour%20N.A.R.%20%21%20Je%20viens%20de%20Snapchat.%20Je%20souhaite%20r%C3%A9server%20%3A%20Moto-cross.%0ADate%20%3A%20%0ANombre%20de%20personnes%20%3A%20"><img src="img/cross-vert-m.webp" alt="" width="720" height="768" loading="lazy"><span><b>Moto-cross</b>dès 800 DH</span></a></li>
     <li><a href="https://wa.me/212602587922?text=Bonjour%20N.A.R.%20%21%20Je%20viens%20de%20Snapchat.%20Je%20souhaite%20r%C3%A9server%20%3A%20Paintball%20%26%20tir.%0ADate%20%3A%20%0ANombre%20de%20personnes%20%3A%20"><img src="img/paintball-visee-m.webp" alt="" width="720" height="768" loading="lazy"><span><b>Paintball &amp; tir</b>dès 200 DH</span></a></li>
+  </ul>
+  <h2>L’ambiance</h2>
+  <ul class="gal">
+    <li><img src="img/groupe-complexe.webp" alt="Un groupe devant le complexe" loading="lazy"></li>
+    <li><img src="img/lambo-raptor.webp" alt="Lamborghini et quads Raptor" loading="lazy"></li>
+    <li><img src="img/amis-ponton.webp" alt="Des amis au bord du circuit de water karting" loading="lazy"></li>
+    <li><img src="img/team-building.webp" alt="Un groupe en team building" loading="lazy"></li>
+    <li><img src="img/famille-casques.webp" alt="Une famille casquée prête à rouler" loading="lazy"></li>
   </ul>
   <h2>Packs</h2>
   <ul class="packs">
