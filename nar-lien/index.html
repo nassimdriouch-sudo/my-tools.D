@@ -21,10 +21,12 @@ a:active{opacity:.8}
 ul{list-style:none;margin:0;padding:0}
 header{margin:0 -16px;background:#0a0a0a}
 header .logo{width:min(88%,420px);height:auto;margin:auto;padding-top:14px}
-.car{position:relative;display:block;margin-top:10px}
-.car img{width:100%;height:auto}
-.car span{position:absolute;inset:auto 16px 12px;display:flex;justify-content:space-between;gap:12px;align-items:baseline}
-.car b{font-size:20px}
+.flash{position:relative;margin-top:10px;aspect-ratio:1;overflow:hidden}
+.flash img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;visibility:hidden}
+.flash img:first-child{visibility:visible}
+.flash.go img{visibility:hidden;animation:cut 3.6s step-end calc(var(--i)*.45s) infinite}
+@keyframes cut{0%{visibility:visible}12.5%,100%{visibility:hidden}}
+@media(prefers-reduced-motion:reduce){.flash.go img{animation-duration:32s;animation-delay:calc(var(--i)*4s)}}
 h1{font-size:32px;line-height:1.05;font-style:italic;font-weight:800;margin:20px 0 6px;text-wrap:balance}
 h2{font-size:24px;line-height:1.1;font-style:italic;font-weight:800;margin:36px 0 14px}
 p{margin:0;color:#c9c9c9}
@@ -33,18 +35,8 @@ p{margin:0;color:#c9c9c9}
 .bar{position:fixed;z-index:2;inset:auto 0 0;padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));background:#0a0a0a}
 .bar .wa{max-width:528px;margin:auto}
 .acts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.acts li:first-child{grid-column:1/-1}
 .acts a{display:grid;place-items:center;height:100%;min-height:60px;padding:10px;background:#262626;border-radius:14px;font-size:17px;font-weight:700;line-height:1.2;text-align:center}
-.car::after{content:"";position:absolute;inset:60% 0 0;background:linear-gradient(transparent,#0a0a0a)}
-.car span{z-index:1}
-.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.gal li:first-child{grid-column:1/-1}
-.gal img{width:100%;height:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px}
-.gal li:first-child img{aspect-ratio:16/10}
-.packs{display:grid;gap:10px}
-.packs a{display:grid;grid-template-columns:1fr auto;gap:4px 12px;background:#b81414;border-radius:14px;padding:15px 16px}
-.packs b,.packs strong{font-size:20px;line-height:1.2}
-.packs span{grid-column:1/-1}
-.note{margin-top:12px}
 .links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .links a{display:grid;place-items:center;min-height:52px;padding:6px;border-radius:14px;background:#fff;color:#0a0a0a;font-weight:700;text-align:center}
 </style>
@@ -53,12 +45,22 @@ p{margin:0;color:#c9c9c9}
 <main>
   <header>
     <img class="logo" src="img/logo-nar.webp" alt="N.A.R. Complexe Sportif Marrakech">
-    <a class="car" href="https://wa.me/212602587922?text=Bonjour%20N.A.R.%20%21%20Je%20viens%20de%20Snapchat.%20Je%20souhaite%20r%C3%A9server%20%3A%20Supercar.%0ADate%20%3A%20%0ANombre%20de%20personnes%20%3A%20"><img src="img/lambo-saut.webp" alt="Deux clients sautent devant une Lamborghini bleue" width="960" height="1024"><span><b>Supercars</b></span></a>
+    <div class="flash" role="img" aria-label="Photos des clients et des machines du complexe">
+      <img src="img/lambo-saut.webp" alt="" width="800" height="800" style="--i:0">
+      <img src="img/groupe-quad.webp" alt="" width="800" height="800" style="--i:1">
+      <img src="img/waterkart-equipe.webp" alt="" width="800" height="800" style="--i:2">
+      <img src="img/lambo-raptor.webp" alt="" width="800" height="800" style="--i:3">
+      <img src="img/amis-ponton.webp" alt="" width="800" height="800" style="--i:4">
+      <img src="img/team-building.webp" alt="" width="800" height="800" style="--i:5">
+      <img src="img/groupe-complexe.webp" alt="" width="800" height="800" style="--i:6">
+      <img src="img/famille-casques.webp" alt="" width="800" height="800" style="--i:7">
+    </div>
   </header>
   <h1>Réservez en un message</h1>
   <p>Touchez une activité : votre message WhatsApp est déjà prêt. Ouvert 7j/7, de 9h à 22h.</p>
   <h2>Activités</h2>
   <ul class="acts">
+    <li><a href="https://wa.me/212602587922?text=Bonjour%20N.A.R.%20%21%20Je%20viens%20de%20Snapchat.%20Je%20souhaite%20r%C3%A9server%20%3A%20Supercars.%0ADate%20%3A%20%0ANombre%20de%20personnes%20%3A%20">Supercars</a></li>
     <li><a href="https://wa.me/212602587922?text=Bonjour%20N.A.R.%20%21%20Je%20viens%20de%20Snapchat.%20Je%20souhaite%20r%C3%A9server%20%3A%20Quad%20%26%20Raptor.%0ADate%20%3A%20%0ANombre%20de%20personnes%20%3A%20">Quad &amp; Raptor</a></li>
     <li><a href="https://wa.me/212602587922?text=Bonjour%20N.A.R.%20%21%20Je%20viens%20de%20Snapchat.%20Je%20souhaite%20r%C3%A9server%20%3A%20Can-Am%20%26%20buggy.%0ADate%20%3A%20%0ANombre%20de%20personnes%20%3A%20">Can-Am &amp; buggy</a></li>
     <li><a href="https://wa.me/212602587922?text=Bonjour%20N.A.R.%20%21%20Je%20viens%20de%20Snapchat.%20Je%20souhaite%20r%C3%A9server%20%3A%20Karting.%0ADate%20%3A%20%0ANombre%20de%20personnes%20%3A%20">Karting</a></li>
@@ -66,21 +68,6 @@ p{margin:0;color:#c9c9c9}
     <li><a href="https://wa.me/212602587922?text=Bonjour%20N.A.R.%20%21%20Je%20viens%20de%20Snapchat.%20Je%20souhaite%20r%C3%A9server%20%3A%20Moto-cross.%0ADate%20%3A%20%0ANombre%20de%20personnes%20%3A%20">Moto-cross</a></li>
     <li><a href="https://wa.me/212602587922?text=Bonjour%20N.A.R.%20%21%20Je%20viens%20de%20Snapchat.%20Je%20souhaite%20r%C3%A9server%20%3A%20Paintball%20%26%20tir.%0ADate%20%3A%20%0ANombre%20de%20personnes%20%3A%20">Paintball &amp; tir</a></li>
   </ul>
-  <h2>L’ambiance</h2>
-  <ul class="gal">
-    <li><img src="img/groupe-complexe.webp" alt="Un groupe devant le complexe" loading="lazy"></li>
-    <li><img src="img/lambo-raptor.webp" alt="Lamborghini et quads Raptor" loading="lazy"></li>
-    <li><img src="img/amis-ponton.webp" alt="Des amis au bord du circuit de water karting" loading="lazy"></li>
-    <li><img src="img/team-building.webp" alt="Un groupe en team building" loading="lazy"></li>
-    <li><img src="img/famille-casques.webp" alt="Une famille casquée prête à rouler" loading="lazy"></li>
-  </ul>
-  <h2>Packs</h2>
-  <ul class="packs">
-    <li><a href="https://wa.me/212602587922?text=Bonjour%20N.A.R.%20%21%20Je%20viens%20de%20Snapchat.%20Je%20souhaite%20r%C3%A9server%20%3A%20Pack%201%20%28900%20DH%29.%0ADate%20%3A%20%0ANombre%20de%20personnes%20%3A%20"><b>Pack 1</b><strong>900 DH</strong><span>Jet ski ou water karting 15 min, karting 15 min</span></a></li>
-    <li><a href="https://wa.me/212602587922?text=Bonjour%20N.A.R.%20%21%20Je%20viens%20de%20Snapchat.%20Je%20souhaite%20r%C3%A9server%20%3A%20Pack%202%20%281%20400%20DH%29.%0ADate%20%3A%20%0ANombre%20de%20personnes%20%3A%20"><b>Pack 2</b><strong>1 400 DH</strong><span>Jet ski ou water karting 15 min, quad 1 h, karting 15 min</span></a></li>
-    <li><a href="https://wa.me/212602587922?text=Bonjour%20N.A.R.%20%21%20Je%20viens%20de%20Snapchat.%20Je%20souhaite%20r%C3%A9server%20%3A%20Pack%203%20%284%20500%20DH%29.%0ADate%20%3A%20%0ANombre%20de%20personnes%20%3A%20"><b>Pack 3</b><strong>4 500 DH</strong><span>Quad, moto-cross, Raptor ou buggy 1 h, supercar 30 min, stand de tir 100 balles, karting 15 min, jet ski ou water karting 15 min</span></a></li>
-  </ul>
-  <p class="note">Piscine et thé marocain offerts avec chaque pack.</p>
   <h2>Nous trouver</h2>
   <ul class="links">
     <li><a href="https://maps.google.com/?cid=8738722265252502275">Google Maps</a></li>
@@ -90,5 +77,12 @@ p{margin:0;color:#c9c9c9}
   </ul>
 </main>
 <div class="bar"><a class="wa" href="https://wa.me/212602587922?text=Bonjour%20N.A.R.%20%21%20Je%20viens%20de%20Snapchat.%20Je%20souhaite%20r%C3%A9server.%0AActivit%C3%A9%20%3A%20%0ADate%20%3A%20%0ANombre%20de%20personnes%20%3A%20"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15L2 22l5.200-1.400A10 10 0 1 0 12 2Zm0 18.200a8.200 8.200 0 0 1-4.200-1.150l-.3-.18-3.080.81.820-3-.2-.31A8.200 8.200 0 1 1 12 20.200Zm4.500-6.140c-.25-.12-1.460-.72-1.690-.8-.23-.08-.39-.12-.56.13-.16.25-.64.8-.78.96-.14.17-.29.19-.54.06a6.700 6.700 0 0 1-3.350-2.930c-.25-.43.25-.4.720-1.340.08-.17.040-.31-.02-.43-.06-.13-.56-1.350-.77-1.840-.2-.49-.41-.42-.56-.43h-.48c-.17 0-.43.060-.66.310-.23.250-.87.850-.87 2.070s.89 2.400 1.010 2.570c.13.160 1.750 2.670 4.240 3.750 1.580.68 2.190.74 2.980.62.480-.07 1.460-.6 1.670-1.180.2-.58.2-1.070.14-1.180-.06-.1-.22-.16-.48-.29Z"/></svg>Réserver sur WhatsApp</a></div>
+<script>
+// Start the photo cuts only once every photo is ready
+{
+  const f = document.querySelector('.flash');
+  Promise.all([...f.children].map(i => i.decode().catch(() => {}))).then(() => f.classList.add('go'));
+}
+</script>
 </body>
 </html>
